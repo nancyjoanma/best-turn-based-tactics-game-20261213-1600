@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline Wardens — Turn-Based Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span class="flame">◆</span> EMBERLINE WARDENS</div>
+    <div id="turnorder" aria-label="Turn order"></div>
+    <div id="roundbox">Map 1 · Round 1</div>
+  </header>
+  <main id="stage">
+    <section id="boardwrap">
+      <canvas id="board" width="768" height="576"></canvas>
+      <div id="overlay"></div>
+    </section>
+    <aside id="panel">
+      <div id="objective"></div>
+      <div id="unitcard"></div>
+      <div id="actions">
+        <button id="btn-attack" type="button">Attack <kbd>F</kbd></button>
+        <button id="btn-ability" type="button">Ability <kbd>Q</kbd></button>
+        <button id="btn-wait" type="button">Wait</button>
+        <button id="btn-end" type="button" class="primary">End Turn <kbd>Space</kbd></button>
+      </div>
+      <div id="legend"></div>
+      <h3>Battle log</h3>
+      <ol id="log"></ol>
+    </aside>
+  </main>
+  <footer id="hints">Click blue tile to move · click enemy in red range to attack · Arrows/WASD cursor · Enter select · Tab cycle wardens · Esc cancel · H help · M mute</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
+<!-- Emberline Wardens: wardens hold a flooded glassworks causeway against rust automatons. Static, offline, keyboard + mouse. -->
